@@ -143,6 +143,7 @@
     <string name="fullscreen_immersive">Vollbild (Alle Leisten ausgeblendet)</string>
     <string name="fullscreen_status_only">Nur Statusleiste ausblenden</string>
     <string name="fullscreen_immersive_avoid_notch">Vollbild (Notch aussparen)</string>
+    <string name="fullscreen_system_bars_untouched">Normal (Systemleisten unverändert)</string>
     <string name="fullscreen_immersive_avoid_notch_desc">Blendet alle Leisten aus und fügt Abstände hinzu, um zu verhindern, dass die Projektion durch die Notch/Aussparung verdeckt wird.</string>
 
     <string name="usb_status">USB Status: %s</string>

@@ -372,6 +372,7 @@
     <string name="fullscreen_none">Обычный (Все панели видны)</string>
     <string name="fullscreen_immersive">Погружение (Поверх выреза)</string>
     <string name="fullscreen_immersive_avoid_notch">Иммерсивный (Избегать выреза)</string>
+    <string name="fullscreen_system_bars_untouched">Обычный (Не трогать системные панели)</string>
     <string name="fullscreen_immersive_avoid_notch_desc">Скрывает все полосы и добавляет отступы, чтобы предотвратить перекрытие проекции вырезом или челкой.</string>
     <string name="fullscreen_status_only">Скрыть только строку состояния</string>
     <string name="allow_external_configuration">Разрешить внешнюю настройку</string>

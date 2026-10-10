@@ -138,6 +138,7 @@ class NetworkListFragment : Fragment(), NetworkDiscovery.Listener {
         builder.setCancelable(false)
         scanDialog = builder.show()
 
+        if (Settings(requireContext()).fullscreenMode == Settings.FullscreenMode.SYSTEM_BARS_UNTOUCHED) return
         scanDialog?.window?.decorView?.apply {
             @Suppress("DEPRECATION")
             systemUiVisibility = (View.SYSTEM_UI_FLAG_FULLSCREEN

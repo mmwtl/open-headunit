@@ -1528,7 +1528,7 @@ class AapProjectionActivity : SurfaceActivity(), IProjectionView.Callbacks, Vide
         // Use activity-local override if present, otherwise use stored settings
         val mode = activityFullscreenOverride ?: settings.fullscreenMode
 
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.KITKAT && mode != Settings.FullscreenMode.NONE) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.KITKAT && !mode.showsSystemBars) {
             window.addFlags(android.view.WindowManager.LayoutParams.FLAG_FULLSCREEN)
         }
 
@@ -1540,7 +1540,7 @@ class AapProjectionActivity : SurfaceActivity(), IProjectionView.Callbacks, Vide
 
         // Workaround for API < 19 (Jelly Bean) where Sticky Immersive Mode doesn't exist.
         // If bars appear (e.g. on touch), hide them again after a delay.
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.KITKAT && mode != Settings.FullscreenMode.NONE) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.KITKAT && !mode.showsSystemBars) {
             window.decorView.setOnSystemUiVisibilityChangeListener { visibility ->
                 if ((visibility and View.SYSTEM_UI_FLAG_FULLSCREEN) == 0) {
                     // Bars are visible. Hide them again.
@@ -1868,7 +1868,7 @@ class AapProjectionActivity : SurfaceActivity(), IProjectionView.Callbacks, Vide
                         if (deltaX < -200 && deltaY < 100) {
                             isPotentialGesture = false
                             val currentEffective = activityFullscreenOverride ?: settings.fullscreenMode
-                            if (currentEffective != Settings.FullscreenMode.NONE) {
+                            if (!currentEffective.showsSystemBars) {
                                 activityFullscreenOverride = Settings.FullscreenMode.NONE
                                 setFullscreen()
                             } else {

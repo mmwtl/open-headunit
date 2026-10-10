@@ -1913,7 +1913,14 @@ class Settings(private val context: Context) {
         NONE(0),
         IMMERSIVE(1),
         STATUS_ONLY(2),
-        IMMERSIVE_WITH_NOTCH(3);
+        IMMERSIVE_WITH_NOTCH(3),
+        // NONE without a single system UI flag. Some OEM SystemUIs (Geely OneOS) take any nonzero
+        // systemUiVisibility on a focused third-party window, even LAYOUT_STABLE, as the cue to
+        // collapse their dock; a window at 0 is ignored and the dock stays as it was.
+        SYSTEM_BARS_UNTOUCHED(4);
+
+        /** The window keeps the system bars and is laid out inside them. */
+        val showsSystemBars get() = this == NONE || this == SYSTEM_BARS_UNTOUCHED
 
         companion object {
             private val map = values().associateBy(FullscreenMode::value)

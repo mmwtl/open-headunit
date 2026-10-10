@@ -1939,6 +1939,7 @@ class SettingsFragment : Fragment() {
                 Settings.FullscreenMode.IMMERSIVE -> getString(R.string.fullscreen_immersive)
                 Settings.FullscreenMode.STATUS_ONLY -> getString(R.string.fullscreen_status_only)
                 Settings.FullscreenMode.IMMERSIVE_WITH_NOTCH -> getString(R.string.fullscreen_immersive_avoid_notch)
+                Settings.FullscreenMode.SYSTEM_BARS_UNTOUCHED -> getString(R.string.fullscreen_system_bars_untouched)
                 else -> getString(R.string.auto)
             },
             onClick = {
@@ -1946,7 +1947,8 @@ class SettingsFragment : Fragment() {
                     getString(R.string.fullscreen_none),
                     getString(R.string.fullscreen_immersive),
                     getString(R.string.fullscreen_status_only),
-                    getString(R.string.fullscreen_immersive_avoid_notch)
+                    getString(R.string.fullscreen_immersive_avoid_notch),
+                    getString(R.string.fullscreen_system_bars_untouched)
                 )
                 MaterialAlertDialogBuilder(requireContext(), R.style.DarkAlertDialog)
                     .setTitle(R.string.start_in_fullscreen_mode)

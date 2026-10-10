@@ -324,6 +324,7 @@
     <string name="fullscreen_immersive">Immersive (Overlay Notch)</string>
     <string name="fullscreen_status_only">Hide status bar only</string>
     <string name="fullscreen_immersive_avoid_notch">Immersive (Avoid Notch)</string>
+    <string name="fullscreen_system_bars_untouched">Normal (System bars untouched)</string>
     <string name="fullscreen_immersive_avoid_notch_desc">Hides all bars and adds padding to prevent the projection from being covered by the Notch/Cutout.</string>
 
     <string name="usb_status">USB Status: %s</string>

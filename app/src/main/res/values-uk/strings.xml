@@ -369,6 +369,7 @@
     <string name="fullscreen_none">Звичайний (Усі панелі видимі)</string>
     <string name="fullscreen_immersive">Повне занурення (Усі панелі приховані)</string>
     <string name="fullscreen_immersive_avoid_notch">Іммерсивний (Уникати вирізу)</string>
+    <string name="fullscreen_system_bars_untouched">Звичайний (Не чіпати системні панелі)</string>
     <string name="fullscreen_immersive_avoid_notch_desc">Приховує всі панелі та додає відступи, щоб запобігти перекриттю проекції вирізом або чубчиком.</string>
     <string name="fullscreen_status_only">Приховати лише рядок стану</string>
     <string name="allow_external_configuration">Дозволити зовнішнє налаштування</string>
