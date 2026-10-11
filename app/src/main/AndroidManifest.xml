@@ -43,8 +43,10 @@
         android:name="android.hardware.bluetooth"
         android:required="false" />
 
+    <!-- Named after the application id: a build signed with another key that declares the same
+         name as an installed copy is refused with INSTALL_FAILED_DUPLICATE_PERMISSION. -->
     <permission
-        android:name="com.andrerinas.openheadunit.permission.NAVIGATION_UPDATE"
+        android:name="${applicationId}.permission.NAVIGATION_UPDATE"
         android:protectionLevel="signature" />
 
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
